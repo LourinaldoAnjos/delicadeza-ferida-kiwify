@@ -1,0 +1,10 @@
+DELICADEZA FERIDA — PÁGINA DE VENDAS
+Modelo aprovado das 10 páginas de vendas de Naldo dos Anjos.
+ 
+1. Extraia o ZIP e mantenha index.html, config.js, site.js, termos.html, privacidade.html, contato.html e img/ juntos na raiz de hospedagem. No Netlify, envie a pasta extraída ao seu projeto quando estiver pronto para publicar.
+2. Oferta mantida da página atual: de R$27,00 por R$10,90.
+3. O checkout Kiwify (https://pay.kiwify.com.br/s5fnfUc) e o Meta Pixel (1863449888259859) foram recuperados da página atual. A integração UTMify segue o modelo, com repasse das UTMs e preferência de medição opcional. Meta Pixel e UTMify carregam em HTTPS após consentimento. Verifique o funcionamento do pixel e das campanhas em um deploy de teste. Os parâmetros de origem são encaminhados aos botões.
+4. O responsável e e-mail de atendimento são os do modelo aprovado. Confirme os dados e complete os dados aplicáveis em config.js. Verifique a garantia, a oferta e as instruções de acesso antes da divulgação.
+5. A imagem principal é a original da página atual, em WebP. As três imagens complementares mostram representações fotográficas do livro; as mensagens são chamadas editoriais e não depoimentos reais. A venda é de produto digital.
+6. O HTML independente inclui todas as imagens e as três páginas jurídicas internas; suas configurações são independentes de config.js. Nenhuma versão foi publicada automaticamente.
+7. Mantido o seletor do selo do Netlify conforme o modelo aprovado. A exibição depende também da versão/configuração do serviço.
